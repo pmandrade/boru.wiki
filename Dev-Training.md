@@ -52,34 +52,34 @@ c.   **Usage**
 
 ## (9) [Nomenclature - _Your Bible of Coding Standards_](https://docs.google.com/document/d/1cpmXtfjqXIW5ohfBUxSMOmnjYTlo8Hii2YSAV5dWkps/edit#heading=h.22bs38sh1vbv)
 1. Fields can be: 
-* * Filled -> NOT NULL
-* * Not Filled -> NULL
+* Filled -> NOT NULL
+* Not Filled -> NULL
 2. Fields can have types:
-* * C -> Checkbox/Boolean
-* * D -> Date
-* * DT -> DateTime
+* C -> Checkbox/Boolean
+* D -> Date
+* DT -> DateTime
 All dates or times should be created from or turned into DateTime objects.
 Follow the example below:
 `<?php
 //DO NOT DO THIS
 $incorrectWay = date("F d, Y", strtotime($someDate));
 
-//AS A FUNCTION:
+`//AS A FUNCTION:`
 function formatTimeDate($someInput, $inputFormat,$outputFormat){
        return DateTime::createFromFormat($inputFormat, $someInput)->format($outputFormat);
 }
-//USE THESE:
+``//USE THESE:``
 $properDate = formatTimeDate(“05-10-16”,”d-m-y”,”Y-m-d”); // 2016-10-05
 $properTime = formatTimeDate(“053055”,”His”,”H:i”); // 05:30
 `
-* * E -> Email
-* * I -> Integer
-* * N -> Number
-* * NN -> Negative Number
-* * O -> Recurring Type / Duration_Minutes
-* * P -> Password
-* * T -> Time
-* * V -> Varchar
+* E -> Email
+* I -> Integer
+* N -> Number
+* NN -> Negative Number
+* O -> Recurring Type / Duration_Minutes
+* P -> Password
+* T -> Time
+* V -> Varchar
 
 ## (10) Standards and Procedures
 
