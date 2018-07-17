@@ -60,17 +60,17 @@ c.   **Usage**
 * DT -> DateTime
 All dates or times should be created from or turned into DateTime objects.
 Follow the example below:
-`<?php
-//DO NOT DO THIS
-$incorrectWay = date("F d, Y", strtotime($someDate));
+`<?php`
+`//DO NOT DO THIS`
+`$incorrectWay = date("F d, Y", strtotime($someDate));`
 
 `//AS A FUNCTION:`
-function formatTimeDate($someInput, $inputFormat,$outputFormat){
-       return DateTime::createFromFormat($inputFormat, $someInput)->format($outputFormat);
-}
-``//USE THESE:``
-$properDate = formatTimeDate(“05-10-16”,”d-m-y”,”Y-m-d”); // 2016-10-05
-$properTime = formatTimeDate(“053055”,”His”,”H:i”); // 05:30
+`function formatTimeDate($someInput, $inputFormat,$outputFormat) {`
+`       return DateTime::createFromFormat($inputFormat, $someInput)->format($outputFormat);`
+`}`
+`//USE THESE:`
+`$properDate = formatTimeDate(“05-10-16”,”d-m-y”,”Y-m-d”); // 2016-10-05`
+`$properTime = formatTimeDate(“053055”,”His”,”H:i”); // 05:30`
 `
 * E -> Email
 * I -> Integer
