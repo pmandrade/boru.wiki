@@ -64,21 +64,19 @@ c.   **Usage**
 
   Follow the example below:
 
-**DO NOT DO THIS:**
+    **DO NOT DO THIS:**
 
-`$incorrectWay = date("F d, Y", strtotime($someDate));`
+    `$incorrectWay = date("F d, Y", strtotime($someDate));`
 
-**AS A FUNCTION:**
+    **AS A FUNCTION:**
 
-`function formatTimeDate($someInput, $inputFormat,$outputFormat) {`
+>     `function formatTimeDate($someInput, $inputFormat,$outputFormat) { return DateTime::createFromFormat($inputFormat, $someInput)->format($outputFormat); }`
 
-`return DateTime::createFromFormat($inputFormat, $someInput)->format($outputFormat); }`
+    **USE THESE:**
 
-**USE THESE:**
+    `$properDate = formatTimeDate(“05-10-16”,”d-m-y”,”Y-m-d”);` // 2016-10-05
 
-`$properDate = formatTimeDate(“05-10-16”,”d-m-y”,”Y-m-d”);` // 2016-10-05
-
-`$properTime = formatTimeDate(“053055”,”His”,”H:i”);` // 05:30
+    `$properTime = formatTimeDate(“053055”,”His”,”H:i”);` // 05:30
 
 * ### E -> Email
 * ### I -> Integer
