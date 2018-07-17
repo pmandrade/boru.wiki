@@ -50,7 +50,7 @@ b.   **Data Structure**
 c.   **Usage**
 
 
-## (9) Nomenclature - _Your Bible of Coding Standards_
+## (9) [Nomenclature - _Your Bible of Coding Standards_](https://docs.google.com/document/d/1cpmXtfjqXIW5ohfBUxSMOmnjYTlo8Hii2YSAV5dWkps/edit#heading=h.22bs38sh1vbv)
 
 
 ## (10) Standards and Procedures
