@@ -70,7 +70,7 @@ c.   **Usage**
 
     **AS A FUNCTION:**
 
->     `function formatTimeDate($someInput, $inputFormat,$outputFormat) { return DateTime::createFromFormat($inputFormat, $someInput)->format($outputFormat); }`
+`function formatTimeDate($someInput, $inputFormat,$outputFormat) { return DateTime::createFromFormat($inputFormat, $someInput) -> format($outputFormat); }`
 
     **USE THESE:**
 
