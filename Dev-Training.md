@@ -55,11 +55,11 @@ c.   **Usage**
 
 ## (10) Standards and Procedures
 
-a.   **Coding Standards**
+a.   **[Coding Standards](https://docs.google.com/document/d/1QXpE9Huu6h7Wog12WlwdAdhTbmWkXtRpW7r0Nf-bBzQ/edit)**
   
-b.   **Development Standards**
+b.   **[Development Standards](https://docs.google.com/document/d/1MamGRJgOr7RLZPzyk5hWImuNFz-AHrB2bjKTzsKsk1s/edit#)**
 
-c.   **Module Standards**
+c.   **[Module Standards](https://docs.google.com/document/d/1KB817SW--l2SV9WrZsqTaB-bYd9fTV5JgjdrvqvBkr0/edit#heading=h.n1bju6s61jgm)**
 
 
 # Stack and Programming Training
